@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import Viewer3D from "../../../components/workspace/viewer3d";
+import Viewer3D from "@/components/workspace/viewer3d";
 
 export default function Preview() {
   return (

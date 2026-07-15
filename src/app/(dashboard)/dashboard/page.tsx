@@ -4,7 +4,8 @@ import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import { createClient } from "@/lib/supabase/client";
 import { Box, Calendar, Eye, Download, AlertTriangle, Loader2, CheckCircle2, XCircle, Clock, Cpu, Sparkles, Layers, Paintbrush } from "lucide-react";
-import Viewer3D from "../../../../components/workspace/viewer3d";
+import Viewer3D from "@/components/workspace/viewer3d";
+
 
 interface GenerationRow {
   id: string;
